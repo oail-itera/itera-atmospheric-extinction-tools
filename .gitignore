@@ -1,0 +1,6 @@
+*.fit
+*.fits
+*.fts
+*.csv
+.DS_Store
+Thumbs.db
