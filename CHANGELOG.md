@@ -1,5 +1,15 @@
 # Changelog
 
+## v1.1.0 – 2026-12-27
+
+- Aplikasi kini bisa dibuka online lewat GitHub Pages (https://oail-itera.github.io/itera-extinction-tools/), selain sebagai file `index.html` offline.
+- Pemberitahuan privasi di aplikasi diperbarui. File FITS tetap diolah di browser dan tidak diunggah ke mana pun, termasuk saat dibuka dari GitHub Pages.
+- Bagian "Lisensi, kode sumber & privasi" ditambahkan di Atribusi.
+- Nomor versi ditampilkan di footer.
+- Pesan galat VizieR kini menyesuaikan tempat aplikasi dibuka (claude.ai, GitHub Pages, atau offline).
+- README diperbarui dengan cara pakai online/offline, privasi, langkah mengaktifkan GitHub Pages, dan cara mengutip.
+- File `ATTRIBUTION.md` dan `.nojekyll` ditambahkan.
+
 ## v1.0.0 – 2026-12-21
 
 Rilis pertama.
