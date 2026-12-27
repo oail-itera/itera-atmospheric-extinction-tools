@@ -4,7 +4,7 @@ Alat berbasis browser untuk menentukan koefisien ekstingsi atmosfer (metode Boug
 
 ### Dua cara memakai
 
-- **Online:** https://oail-itera.github.io/itera-extinction-tools/
+- **Online:** https://oail-itera.github.io/itera-atmospheric-extinction-tools/
 - **Offline:** unduh **`index.html`** dari bagian *Assets* di bawah, lalu buka di Chrome atau Edge versi terbaru. Firefox juga bisa.
 
 **Data Anda tetap di komputer Anda.** Dibuka online maupun offline, file FITS diolah di browser Anda dan tidak diunggah ke mana pun.

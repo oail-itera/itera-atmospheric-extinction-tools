@@ -4,8 +4,8 @@ Alat sederhana berbasis browser untuk menentukan **koefisien ekstingsi atmosfer*
 
 Dikembangkan oleh Tim Pengembang Itera Simple Atmospheric Extinction and Sky Brightness Measurement Tools di Observatorium Astronomi Itera Lampung (OAIL), Institut Teknologi Sumatera.
 
-**▶ Buka aplikasi: <https://oail-itera.github.io/itera-extinction-tools/>**  
-**⬇ Versi offline: unduh `index.html` dari [Releases](https://github.com/oail-itera/itera-extinction-tools/releases)**
+**▶ Buka aplikasi: <https://oail-itera.github.io/itera-atmospheric-extinction-tools/>**  
+**⬇ Versi offline: unduh `index.html` dari [Releases](https://github.com/oail-itera/itera-atmospheric-extinction-tools/releases)**
 
 ![Tampilan utama](docs/screenshot-main.png)
 
@@ -18,7 +18,7 @@ Dikembangkan oleh Tim Pengembang Itera Simple Atmospheric Extinction and Sky Bri
 
 | | Online (GitHub Pages) | Offline (file `index.html`) |
 |---|---|---|
-| Cara membuka | Buka <https://oail-itera.github.io/itera-extinction-tools/> | Unduh `index.html` dari Releases, lalu klik dua kali |
+| Cara membuka | Buka <https://oail-itera.github.io/itera-atmospheric-extinction-tools/> | Unduh `index.html` dari Releases, lalu klik dua kali |
 | Instalasi | Tidak perlu | Tidak perlu |
 | Internet | Perlu untuk membuka halaman | Tidak perlu, kecuali untuk VizieR |
 | Katalog VizieR | Bisa | Bisa, bila ada internet |
@@ -121,10 +121,10 @@ Perangkat seluler (ponsel/tablet) tidak didukung.
 
 ## Menerbitkan ke GitHub Pages (untuk pengelola repo)
 
-1. Unggah semua isi folder ini ke repo publik `oail-itera/itera-extinction-tools`, di cabang `main`.
+1. Unggah semua isi folder ini ke repo publik `oail-itera/itera-atmospheric-extinction-tools`, di cabang `main`.
 2. Buka **Settings → Pages**.
 3. Pada **Build and deployment → Source**, pilih **Deploy from a branch**. Lalu pilih **Branch: `main`**, folder **`/ (root)`**, dan klik **Save**.
-4. Tunggu 1–2 menit. Situs akan tersedia di `https://oail-itera.github.io/itera-extinction-tools/`.
+4. Tunggu 1–2 menit. Situs akan tersedia di `https://oail-itera.github.io/itera-atmospheric-extinction-tools/`.
 5. Untuk rilis offline, buka **Releases → Draft a new release** dan buat tag baru (mis. `v1.1.0`). Lampirkan `index.html` sebagai asset, lalu tempel isi `RELEASE_NOTES_v1.1.0.md`.
 
 GitHub Pages gratis untuk repositori publik. File `.nojekyll` membuat GitHub menyajikan file apa adanya tanpa diproses Jekyll.
@@ -166,6 +166,6 @@ Data katalog, database ASTAP, dan font tetap mengikuti lisensi dan ketentuan pem
 
 Bila aplikasi ini membantu penelitian Anda, mohon cantumkan:
 
-> Tim Pengembang Itera Simple Atmospheric Extinction and Sky Brightness Measurement Tools (2026). *Itera Simple Atmospheric Extinction and Sky Brightness Measurement Tools* (v1.1.0). Observatorium Astronomi Itera Lampung, Institut Teknologi Sumatera. https://github.com/oail-itera/itera-extinction-tools
+> Tim Pengembang Itera Simple Atmospheric Extinction and Sky Brightness Measurement Tools (2026). *Itera Simple Atmospheric Extinction and Sky Brightness Measurement Tools* (v1.1.0). Observatorium Astronomi Itera Lampung, Institut Teknologi Sumatera. https://github.com/oail-itera/itera-atmospheric-extinction-tools
 
 Juga cantumkan pengakuan untuk katalog yang Anda pakai (Gaia, APASS, VizieR) sesuai [ATTRIBUTION.md](ATTRIBUTION.md).

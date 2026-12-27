@@ -2,7 +2,7 @@
 
 ## v1.1.0 – 2026-12-27
 
-- Aplikasi kini bisa dibuka online lewat GitHub Pages (https://oail-itera.github.io/itera-extinction-tools/), selain sebagai file `index.html` offline.
+- Aplikasi kini bisa dibuka online lewat GitHub Pages (https://oail-itera.github.io/itera-atmospheric-extinction-tools/), selain sebagai file `index.html` offline.
 - Pemberitahuan privasi di aplikasi diperbarui. File FITS tetap diolah di browser dan tidak diunggah ke mana pun, termasuk saat dibuka dari GitHub Pages.
 - Bagian "Lisensi, kode sumber & privasi" ditambahkan di Atribusi.
 - Nomor versi ditampilkan di footer.
